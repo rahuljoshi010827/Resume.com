@@ -1,0 +1,40 @@
+
+body {
+   background-color: #dfe1cf;
+}
+
+h1 {
+    color: #000000;
+    font-size: 37px;
+    border-bottom: 1px solid #000000;
+    padding-top: 10px;
+    padding-left: 10px;
+h5 {
+    padding-left: 10px;
+
+}    
+}
+p {     
+    color: #000000;
+    font-size: 20px;
+    padding-left: 10px;
+}
+button {
+    background-color: #0a0909;
+    color: white;
+    padding: 15px 20px;
+    padding-left: 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #034fc7;
+}
+.social-icon {
+    font-size: 30px;
+    margin: 0 10px;
+    color: #003f7d;
+}
